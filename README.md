@@ -2,6 +2,8 @@
 
 Daily training material and concept maintenance
 
+***To open .docx files click on "View RAW" (this opens the file in a new tab)***
+
 **7th December 2026**
 
                     1. Git workflow (add, commit, push, pull, branching)
