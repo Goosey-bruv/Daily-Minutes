@@ -3,10 +3,21 @@
 Daily training material and concept maintenance
 
 **7th December 2026**
-                    
+
                     1. Git workflow (add, commit, push, pull, branching)
 
                     2. About RDBMS
                     
                     3. SQL QOTD on SSMS
                     
+**8th December 2026**
+
+                    1. Normalisation Concepts (1NF, 2NF, 3NF) and Hands-On Practice
+
+                    2. NoSQL Concepts
+
+                    3. MongoDB Concepts and Hands-On Practice
+
+**9th December 2026**
+
+                    1. Agile Methodologies and Scrum Concepts
