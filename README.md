@@ -21,3 +21,6 @@ Daily training material and concept maintenance
 **9th December 2026**
 
                     1. Agile Methodologies and Scrum Concepts
+
+                    2. SOLID Principles
+                    
