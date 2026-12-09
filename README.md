@@ -25,4 +25,7 @@ Daily training material and concept maintenance
                     1. Agile Methodologies and Scrum Concepts
 
                     2. SOLID Principles
+
+                    3. Design Patterns and some examples
+                    
                     
