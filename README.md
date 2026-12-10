@@ -28,4 +28,11 @@ Daily training material and concept maintenance
 
                     3. Design Patterns and some examples
                     
+**10th December 2026**
+
+                    1. Created a HTML page and added CSS styling
+
+                    2. Practicing JavaScript syntax
+
+                    3. JSON Concepts and integration into HTML and JS
                     
