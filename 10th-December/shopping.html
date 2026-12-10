@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background-color: #f8fafc;
+            color: #1e293b;
+            margin: 0;
+        }
+
+        h1 {
+            color: #1e3a8a;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        #status {
+            margin: 15px 0 25px 0;
+            font-size: 15px;
+            color: #0f172a;
+        }
+
+        /* Responsive Grid for Product Cards */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        /* Individual Product Card */
+        .card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 25px 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card img {
+            width: 140px;
+            height: 140px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 16px;
+            margin: 0 0 10px 0;
+            color: #0f172a;
+        }
+
+        .card p {
+            margin: 6px 0;
+            font-size: 14px;
+            color: #334155;
+        }
+
+        .card .price {
+            color: #16a34a;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Online Shopping Store</h1>
+
+    <button onclick="loadProducts()">Load Products</button>
+
+    <p id="status"></p>
+
+    <div id="products" class="product-grid"></div>
+
+    <script>
+        async function loadProducts() {
+            const statusEl = document.getElementById("status");
+            const container = document.getElementById("products");
+
+            try {
+                statusEl.textContent = "Loading products...";
+
+                // Fetch the first 12 products matching your JSON data
+                const response = await fetch("https://dummyjson.com/products?limit=12");
+
+                if (!response.ok) {
+                    throw new Error("Failed to fetch products");
+                }
+
+                const data = await response.json();
+                const products = data.products;
+
+                container.innerHTML = "";
+
+                products.forEach(product => {
+                    container.innerHTML += `
+                        <div class="card">
+                            <img src="${product.thumbnail}" alt="${product.title}">
+                            <h3>${product.title}</h3>
+                            <p>${product.category}</p>
+                            <p class="price">$${product.price}</p>
+                            <p>Rating: ${product.rating}/5</p>
+                            <p>Stock: ${product.stock}</p>
+                        </div>
+                    `;
+                });
+
+                statusEl.textContent = `${products.length} products loaded`;
+
+            } catch (error) {
+                statusEl.textContent = error.message;
+            }
+        }
+    </script>
+
+</body>
+</html>
