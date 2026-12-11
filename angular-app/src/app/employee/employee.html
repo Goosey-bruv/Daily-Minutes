@@ -1,21 +1,15 @@
-<h2>Employee Details</h2>
+<h2>Child Component</h2>
 
-<label>Employee Name:</label>
-<input type="text" [(ngModel)]="empName">
+<p>Employee Name: {{ employeeName() }}</p>
 
-<br><br>
+<p>Department: {{ department() }}</p>
 
-<label>Department:</label>
-<input type="text" [(ngModel)]="dept">
+<p>Salary: {{ salary() }}</p>
 
-<br><br>
+<button (click)="increaseSalary()">
+    Increase Salary
+</button>
 
-<label>Salary:</label>
-<input type="number" [(ngModel)]="salary">
-
-<h3>Update details</h3>
-
-<p>Name: {{ empName }}</p>
-<p>Department: {{ dept }}</p>
-<p>Salary: {{ salary }}</p>
-<p>Annual Salary: {{ salary * 12 }}</p>
+<button (click)="decreaseSalary()">
+    Decrease Salary
+</button>
