@@ -1,0 +1,83 @@
+<div style="max-width: 850px; margin: 24px auto; background: #fff; padding: 32px; border-radius: 8px; display: grid; grid-template-columns: 1fr 1.4fr; gap: 32px;">
+  <div>
+    <h2>Contact Information</h2>
+    <p><strong>Address:</strong> Tech Park, Sector 5, Bhubaneswar, India</p>
+    <p><strong>Email:</strong> support&#64;shopzone.example</p>
+    <p><strong>Phone:</strong> +91 98765 43210</p>
+    <p><strong>Hours:</strong> Mon – Sat, 9:00 AM – 6:00 PM</p>
+  </div>
+
+  <div>
+    <h2>Send Us a Message</h2>
+
+    @if (submitted) {
+      <div style="padding: 14px; background: #dff0d8; color: #2b542c; border-radius: 6px; margin-bottom: 16px;">
+        Thank you! Your message has been submitted successfully.
+      </div>
+    }
+
+    <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)" style="display: flex; flex-direction: column; gap: 12px;">
+      <div>
+        <label>Full Name *</label>
+        <input
+          type="text"
+          name="name"
+          [(ngModel)]="contactData.name"
+          #nameField="ngModel"
+          required
+          minlength="2"
+          style="width: 100%; padding: 8px; margin-top: 4px;"
+        />
+        @if (nameField.invalid && nameField.touched) {
+          <small style="color: #d9534f;">Name is required (min 2 characters).</small>
+        }
+      </div>
+
+      <div>
+        <label>Email Address *</label>
+        <input
+          type="email"
+          name="email"
+          [(ngModel)]="contactData.email"
+          #emailField="ngModel"
+          required
+          email
+          style="width: 100%; padding: 8px; margin-top: 4px;"
+        />
+        @if (emailField.invalid && emailField.touched) {
+          <small style="color: #d9534f;">Please enter a valid email address.</small>
+        }
+      </div>
+
+      <div>
+        <label>Subject *</label>
+        <input
+          type="text"
+          name="subject"
+          [(ngModel)]="contactData.subject"
+          required
+          style="width: 100%; padding: 8px; margin-top: 4px;"
+        />
+      </div>
+
+      <div>
+        <label>Message *</label>
+        <textarea
+          name="message"
+          rows="4"
+          [(ngModel)]="contactData.message"
+          required
+          style="width: 100%; padding: 8px; margin-top: 4px;"
+        ></textarea>
+      </div>
+
+      <button
+        type="submit"
+        [disabled]="contactForm.invalid"
+        style="background: #ffd814; border: none; padding: 10px; border-radius: 20px; font-weight: 600; cursor: pointer;"
+      >
+        Submit Inquiry
+      </button>
+    </form>
+  </div>
+</div>

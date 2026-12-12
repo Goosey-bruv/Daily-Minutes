@@ -1,0 +1,40 @@
+<section class="hero">
+  <div class="hero-content">
+    <h1>Great Tech & Everyday Essentials</h1>
+    <p>Up to 40% off on top electronics, accessories, and audio gear.</p>
+    <a routerLink="/products" class="cta-btn">Shop All Deals</a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Shop by Category</h2>
+  <div class="category-grid">
+    <a [routerLink]="['/products']" [queryParams]="{ category: 'Electronics' }" class="cat-card">
+      <h3>Laptops & Mobiles</h3>
+      <p>Explore latest devices →</p>
+    </a>
+    <a [routerLink]="['/products']" [queryParams]="{ category: 'Accessories' }" class="cat-card">
+      <h3>PC Accessories</h3>
+      <p>Keyboards, mice & more →</p>
+    </a>
+    <a [routerLink]="['/products']" [queryParams]="{ category: 'Audio' }" class="cat-card">
+      <h3>Headphones & Audio</h3>
+      <p>Immersive sound →</p>
+    </a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Today's Top Deals</h2>
+  <div class="deals-grid">
+    @for (item of featuredProducts; track item.id) {
+      <div class="product-card">
+        <img [src]="item.image" [alt]="item.title" [routerLink]="['/products', item.id]" />
+        <h3 [routerLink]="['/products', item.id]">{{ item.title }}</h3>
+        <p class="rating">★ {{ item.rating }} / 5</p>
+        <p class="price">₹{{ item.price | number }}</p>
+        <button (click)="cartService.addToCart(item)" class="add-btn">Add to Cart</button>
+      </div>
+    }
+  </div>
+</section>

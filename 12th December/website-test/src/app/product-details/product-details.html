@@ -1,0 +1,29 @@
+<div style="max-width: 900px; margin: 24px auto; background: #fff; padding: 28px; border-radius: 8px;">
+  @if (product) {
+    <div style="display: flex; gap: 32px; flex-wrap: wrap;">
+      <img [src]="product.image" [alt]="product.title" style="width: 320px; border-radius: 6px;" />
+      <div style="flex: 1;">
+        <span style="color: #565959;">{{ product.category }}</span>
+        <h2 style="margin: 6px 0;">{{ product.title }}</h2>
+        <p style="color: #e47911;">★ {{ product.rating }} / 5</p>
+        <h3>₹{{ product.price | number }}</h3>
+        <p style="line-height: 1.5; color: #333;">{{ product.description }}</p>
+
+        <div style="display: flex; gap: 12px; margin-top: 20px;">
+          <button
+            (click)="cartService.addToCart(product)"
+            style="background: #ffd814; border: none; padding: 10px 24px; border-radius: 20px; font-weight: 600; cursor: pointer;"
+          >
+            Add to Cart
+          </button>
+          <a routerLink="/products" style="padding: 10px 20px; border: 1px solid #ccc; border-radius: 20px; text-decoration: none; color: #111;">
+            ← Back to Products
+          </a>
+        </div>
+      </div>
+    </div>
+  } @else {
+    <p>Product not found.</p>
+    <a routerLink="/products">Return to Products</a>
+  }
+</div>
