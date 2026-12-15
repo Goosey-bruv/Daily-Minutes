@@ -5,9 +5,10 @@ import { EmployeeSkills } from './employee-skills/employee-skills';
 import { PurchaseOrder } from './purchase-order/purchase-order';
 import { Registration } from './registration/registration';
 import { RxjsDemo } from './rxjs-demo/rxjs-demo';
+import { CountdownTimerrxjs } from './countdown-timerrxjs/countdown-timerrxjs';
 
 @Component({
-  imports: [RouterOutlet, ReactiveEmployee, EmployeeSkills, PurchaseOrder, Registration, RxjsDemo],
+  imports: [RouterOutlet, ReactiveEmployee, EmployeeSkills, PurchaseOrder, Registration, RxjsDemo, CountdownTimerrxjs],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
