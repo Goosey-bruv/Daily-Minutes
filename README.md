@@ -30,9 +30,25 @@ Daily training material and concept maintenance
                     
 **10th December 2026**
 
-                    1. Created a HTML page and added CSS styling
+                    1. APIs & JSON
 
-                    2. Practicing JavaScript syntax
+                    2. sync/async processes, thumbnail optimization, and API pagination in HTML/JS
 
-                    3. JSON Concepts and integration into HTML and JS
+**11th December 2026**
+
+                    1. Connected `.html` and `.ts` using interpolation, event binding, and two-way `[(ngModel)]`
+
+                    2. Built parent-child components, `@if`/`@else` logic, `inject()` DI, and basic routing
+
+**12th December 2026**
+
+                    1. Added wildcard `NotFound` routing (`**`) and template-driven forms (`#` variables, `ngModel`, `<select>`)
+
+                    2. Practiced hands-on
+
+**14th December 2026**
+
+                    1. **Reactive Forms:** Created dynamic user-driven forms using `FormGroup`, `FormControl`, `FormArray`, and custom validators
+
+                    2. **RxJS:** Explored lazy Observables (`next`, `error`, `complete`), `Subject`, and `BehaviorSubject`
                     
