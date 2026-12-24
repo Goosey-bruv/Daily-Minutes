@@ -1,5 +1,0 @@
-CREATE DATABASE ShoppingDB;
-GO
-
-USE ShoppingDB;
-GO

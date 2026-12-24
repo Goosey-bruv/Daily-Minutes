@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anika\\source\\repos\\Daily-Minutes-Chubb\\24th-December\\DotNet-Demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DFCC4F9D-1ECB-C00F-69B4-8762F7EC803D}|DotNet-Demo\\DotNet-Demo.csproj|c:\\users\\anika\\source\\repos\\daily-minutes-chubb\\24th-december\\dotnet-demo\\dotnet-demo\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFCC4F9D-1ECB-C00F-69B4-8762F7EC803D}|DotNet-Demo\\DotNet-Demo.csproj|solutionrelative:dotnet-demo\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFCC4F9D-1ECB-C00F-69B4-8762F7EC803D}|DotNet-Demo\\DotNet-Demo.csproj|c:\\users\\anika\\source\\repos\\daily-minutes-chubb\\24th-december\\dotnet-demo\\dotnet-demo\\views\\student\\lastname.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DFCC4F9D-1ECB-C00F-69B4-8762F7EC803D}|DotNet-Demo\\DotNet-Demo.csproj|solutionrelative:dotnet-demo\\views\\student\\lastname.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFCC4F9D-1ECB-C00F-69B4-8762F7EC803D}|DotNet-Demo\\DotNet-Demo.csproj|c:\\users\\anika\\source\\repos\\daily-minutes-chubb\\24th-december\\dotnet-demo\\dotnet-demo\\views\\student\\firstname.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DFCC4F9D-1ECB-C00F-69B4-8762F7EC803D}|DotNet-Demo\\DotNet-Demo.csproj|solutionrelative:dotnet-demo\\views\\student\\firstname.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFCC4F9D-1ECB-C00F-69B4-8762F7EC803D}|DotNet-Demo\\DotNet-Demo.csproj|c:\\users\\anika\\source\\repos\\daily-minutes-chubb\\24th-december\\dotnet-demo\\dotnet-demo\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DFCC4F9D-1ECB-C00F-69B4-8762F7EC803D}|DotNet-Demo\\DotNet-Demo.csproj|solutionrelative:dotnet-demo\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LastName.cshtml",
+              "DocumentMoniker": "C:\\Users\\anika\\source\\repos\\Daily-Minutes-Chubb\\24th-December\\DotNet-Demo\\DotNet-Demo\\Views\\Student\\LastName.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Demo\\Views\\Student\\LastName.cshtml",
+              "ToolTip": "C:\\Users\\anika\\source\\repos\\Daily-Minutes-Chubb\\24th-December\\DotNet-Demo\\DotNet-Demo\\Views\\Student\\LastName.cshtml",
+              "RelativeToolTip": "DotNet-Demo\\Views\\Student\\LastName.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-24T06:09:40.575Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FirstName.cshtml",
+              "DocumentMoniker": "C:\\Users\\anika\\source\\repos\\Daily-Minutes-Chubb\\24th-December\\DotNet-Demo\\DotNet-Demo\\Views\\Student\\FirstName.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Demo\\Views\\Student\\FirstName.cshtml",
+              "ToolTip": "C:\\Users\\anika\\source\\repos\\Daily-Minutes-Chubb\\24th-December\\DotNet-Demo\\DotNet-Demo\\Views\\Student\\FirstName.cshtml",
+              "RelativeToolTip": "DotNet-Demo\\Views\\Student\\FirstName.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-24T06:09:06.957Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\anika\\source\\repos\\Daily-Minutes-Chubb\\24th-December\\DotNet-Demo\\DotNet-Demo\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Demo\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\anika\\source\\repos\\Daily-Minutes-Chubb\\24th-December\\DotNet-Demo\\DotNet-Demo\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "DotNet-Demo\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-24T06:08:16.033Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\anika\\source\\repos\\Daily-Minutes-Chubb\\24th-December\\DotNet-Demo\\DotNet-Demo\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "DotNet-Demo\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\anika\\source\\repos\\Daily-Minutes-Chubb\\24th-December\\DotNet-Demo\\DotNet-Demo\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "DotNet-Demo\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T06:07:59.658Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
