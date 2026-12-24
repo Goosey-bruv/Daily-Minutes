@@ -1,2 +1,34 @@
-﻿This is Index Page
+﻿@model DotNet_Demo.Models.Student
+
+<h1>Student Information</h1>
+
+<p>Id: @Model.Id</p>
+<p>Name: @Model.Name</p>
+<p>Course: @Model.Course</p>
+<p>Marks: @Model.Marks</p>
+
+@* <p>Name: @ViewData["Name"]</p>
+<p>Age: @ViewData["Age"]</p>
+<p>Course: @ViewData["Course"]</p>
+<p>Marks: @ViewData["Marks"]</p> *@
+
+@* @{
+    var students = ViewData["Students"] as List<string>; 
+}
+@if (students != null)
+{
+    <ul>
+        @foreach (var student in students)
+        {
+            <li>@student</li>
+        }
+    </ul>
+} *@
+
+@* <ul>
+    @foreach (var student in ViewBag.Students)
+    {
+        <li>@student</li>
+    }
+</ul> *@
 
