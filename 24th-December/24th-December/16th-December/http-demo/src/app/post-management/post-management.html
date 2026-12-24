@@ -1,0 +1,73 @@
+<h2>Post Management</h2>
+
+@if (errorMessage()) {
+  <p style="color: red;">{{ errorMessage() }}</p>
+}
+@if (statusMessage()) {
+  <p>{{ statusMessage() }}</p>
+}
+
+<hr>
+
+<!-- Find Post by ID -->
+<h3>Find Post by ID</h3>
+<input type="number" [(ngModel)]="searchId" placeholder="Enter Post ID (1-100)">
+<button (click)="fetchById()">Get Post</button>
+
+@if (selectedPost(); as post) {
+  <div>
+    <p><strong>#{{ post.id }} - {{ post.title }}</strong></p>
+    <p>{{ post.body }}</p>
+  </div>
+}
+
+<hr>
+
+<!-- Create / Update Form -->
+<h3>{{ editingId ? 'Update Post #' + editingId : 'Create Post' }}</h3>
+<div>
+  <input type="text" [(ngModel)]="title" placeholder="Title">
+</div>
+<br>
+<div>
+  <textarea [(ngModel)]="body" rows="3" placeholder="Body"></textarea>
+</div>
+<br>
+<button (click)="savePost()">{{ editingId ? 'Update' : 'Create' }}</button>
+@if (editingId) {
+  <button (click)="resetForm()">Cancel</button>
+}
+
+<hr>
+
+<!-- All Posts List -->
+<h3>All Posts</h3>
+<button (click)="loadAllPosts()">Reload All</button>
+
+<table border="1" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Title</th>
+      <th>Body</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (post of posts(); track post.id) {
+      <tr>
+        <td>{{ post.id }}</td>
+        <td>{{ post.title }}</td>
+        <td>{{ post.body }}</td>
+        <td>
+          <button (click)="startEdit(post)">Edit</button>
+          <button (click)="removePost(post.id)">Delete</button>
+        </td>
+      </tr>
+    } @empty {
+      <tr>
+        <td colspan="4">No posts available.</td>
+      </tr>
+    }
+  </tbody>
+</table>

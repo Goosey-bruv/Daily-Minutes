@@ -1,0 +1,31 @@
+<header class="navbar">
+  <div class="nav-left">
+    <a routerLink="/" class="brand">ShopZone</a>
+    <nav class="nav-links">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+      <a routerLink="/products" routerLinkActive="active">Products</a>
+      <a routerLink="/about" routerLinkActive="active">About Us</a>
+      <a routerLink="/contact" routerLinkActive="active">Contact Us</a>
+    </nav>
+  </div>
+
+  <form class="search-bar" (ngSubmit)="onSearch()">
+    <input
+      type="text"
+      name="search"
+      [(ngModel)]="searchQuery"
+      placeholder="Search products, brands and more..."
+    />
+    <button type="submit">Search</button>
+  </form>
+
+  <div class="nav-right">
+    <a routerLink="/cart" class="cart-link">
+      Cart <span class="badge">{{ cartService.totalCount() }}</span>
+    </a>
+  </div>
+</header>
+
+<main class="main-content">
+  <router-outlet />
+</main>

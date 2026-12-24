@@ -1,0 +1,33 @@
+// import { Component, inject, signal } from '@angular/core';
+// import { ActivatedRoute } from '@angular/router';
+
+// @Component({
+//   selector: 'app-employees',
+//   imports: [],
+//   templateUrl: './employees.html',
+//   styleUrl: './employees.css'
+// })
+
+//basic query parameter
+// export class Employees {
+//   route = inject(ActivatedRoute);
+//   department = signal('');
+//   constructor() {
+//     this.route.queryParamMap.subscribe(params => {
+//       this.department.set(params.get('department') ?? 'All'); //
+//     });
+//   }
+// }
+
+
+//nested routing
+import { Component } from '@angular/core';
+import { RouterLink, RouterOutlet } from '@angular/router';
+
+@Component({
+  selector: 'app-employees',
+  imports: [RouterLink, RouterOutlet],
+  templateUrl: './employees.html',
+  styleUrl: './employees.css'
+})
+export class Employees {}
