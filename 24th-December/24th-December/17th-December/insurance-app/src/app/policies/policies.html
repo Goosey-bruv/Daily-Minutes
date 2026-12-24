@@ -1,0 +1,12 @@
+<h2>Available Insurance Policies</h2>
+
+<ul>
+  @for (policy of policies; track policy.id) {
+    <li>
+      <strong>{{ policy.name }}</strong> ({{ policy.type }}) — ₹{{ policy.premium }}/year
+      <a [routerLink]="['/policy-details', policy.id]">
+        <button>View Details</button>
+      </a>
+    </li>
+  }
+</ul>

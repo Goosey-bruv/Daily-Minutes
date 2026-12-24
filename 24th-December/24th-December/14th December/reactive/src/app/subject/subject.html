@@ -1,0 +1,37 @@
+<h2>Shopping Cart (Subject & BehaviorSubject)</h2>
+
+<p>Current Cart Count: <strong>{{ currentCartCount() }}</strong></p>
+
+<button (click)="removeProduct()" [disabled]="currentCartCount() === 0">- Remove</button>
+<button (click)="addProduct()">+ Add Product</button>
+
+<hr>
+
+<h3>Subscriber 1</h3>
+<p>Status: {{ sub1Active() ? 'Subscribed' : 'Not subscribed' }}</p>
+<p>Received Value: {{ sub1Value() !== null ? sub1Value() : 'None' }}</p>
+<button (click)="toggleSubscriber1()">
+  {{ sub1Active() ? 'Unsubscribe' : 'Subscribe' }}
+</button>
+
+<hr>
+
+<h3>Subscriber 2</h3>
+<p>Status: {{ sub2Active() ? 'Subscribed' : 'Not subscribed' }}</p>
+<p>Received Value: {{ sub2Value() !== null ? sub2Value() : 'None' }}</p>
+<button (click)="toggleSubscriber2()">
+  {{ sub2Active() ? 'Unsubscribe' : 'Subscribe' }}
+</button>
+
+<hr>
+
+<h3>Logs</h3>
+<ul>
+  @for (entry of logs(); track $index) {
+    <li>{{ entry }}</li>
+  } @empty {
+    <li>No output yet.</li>
+  }
+</ul>
+
+<button (click)="resetDemo()">Reset Demo</button>

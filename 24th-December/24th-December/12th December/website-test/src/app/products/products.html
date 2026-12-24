@@ -1,0 +1,50 @@
+<div class="search-layout">
+  <aside class="filters">
+    <h3>Filters</h3>
+
+    <label>Category</label>
+    <select [(ngModel)]="selectedCategory" (change)="applyFilters()">
+      <option value="All">All Categories</option>
+      <option value="Electronics">Electronics</option>
+      <option value="Accessories">Accessories</option>
+      <option value="Audio">Audio</option>
+    </select>
+
+    <label>Max Price: ₹{{ maxPrice | number }}</label>
+    <input
+      type="range"
+      min="500"
+      max="60000"
+      step="500"
+      [(ngModel)]="maxPrice"
+      (input)="applyFilters()"
+    />
+  </aside>
+
+  <section class="results">
+    <p class="result-count">
+      Showing {{ filteredProducts.length }} results
+      @if (searchTerm) {
+        for "<strong>{{ searchTerm }}</strong>"
+      }
+    </p>
+
+    <div class="results-grid">
+      @for (item of filteredProducts; track item.id) {
+        <div class="card">
+          <img [src]="item.image" [alt]="item.title" [routerLink]="['/products', item.id]" />
+          <span class="cat-tag">{{ item.category }}</span>
+          <h4 [routerLink]="['/products', item.id]">{{ item.title }}</h4>
+          <p class="rating">★ {{ item.rating }}</p>
+          <p class="price">₹{{ item.price | number }}</p>
+          <div class="actions">
+            <button [routerLink]="['/products', item.id]" class="view-btn">Details</button>
+            <button (click)="cartService.addToCart(item)" class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      } @empty {
+        <p>No products matched your search or filter criteria.</p>
+      }
+    </div>
+  </section>
+</div>
